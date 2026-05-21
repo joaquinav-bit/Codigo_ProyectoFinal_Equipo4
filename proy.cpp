@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 using namespace std;
 
 class empleado{
@@ -57,4 +58,53 @@ class area: public empleado{
         mostrarInfo();
         cout << "Posición dentro del área de " << m_departamento << ":" << m_posicion << endl;
     }
+
+class Estacionamiento
+{
+    private:
+    vector<bool> lugares;
+
+    public:
+        Estacionamiento()
+        {
+            lugares.resize(50,false);
+
+        }
+        for(int i = 0; i < 100; i++)
+        {
+            if(lugares[i] == false)
+            {
+                lugares[i] = true;
+                return i + 1;
+            }
+        }
+        return-1
+}
+
+void lugarVacio(int lugares)
+{
+    lugar[lugares-1]=false;
+}
+
 };
+
+int main()
+{
+    vector<empleado> empleados=
+    {
+        {"1001", "Jo", "Ingeniero", "7" }
+        {"1002", "Da", "Ingenierio", "12"}
+        {"1003", "Ed", "Contador", "5"}
+        {"1004", "Ru", "Ingeniero", "12" }
+        {"1005", "O", "Contador", "12"}
+        {"1006", "Di", "Contador", "5"}
+        {"1007", "Ga", "Ingenierior", "12"}
+        {"1008", "Lu", "Contador", "7"}
+        {"1009", "Ma", "Contador", "7"}
+        {"1010", "Da", "Ingeniero", "7"}
+
+    }
+
+
+
+}
